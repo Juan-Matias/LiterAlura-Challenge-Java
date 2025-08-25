@@ -1,0 +1,6 @@
+CREATE TABLE book (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(500) NOT NULL,
+    copyright BOOLEAN DEFAULT FALSE,
+    download_count INT DEFAULT 0
+);
